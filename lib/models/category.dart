@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 enum Categories{
   vegetables,
   fruit,
@@ -7,7 +8,7 @@ enum Categories{
   sweets,
   spices,
   convenience,
-  hygine,
+  hygiene,
   other
 }
 
